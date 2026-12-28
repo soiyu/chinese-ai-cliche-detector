@@ -1,0 +1,1 @@
+# Uses ModelScope Studio built-in Gradio 6.x runtime; cliche_detector uses Python stdlib only.

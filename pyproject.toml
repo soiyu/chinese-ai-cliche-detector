@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chinese-ai-cliche-detector"
+version = "1.0.0"
+description = "Zero-dependency Chinese AI Cliché & Sentence-Length ECG Detector for Webnovels and WeChat Official Accounts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["chinese", "ai-detector", "de-ai", "webnovel", "wechat", "nlp", "gaibi"]
+
+[project.scripts]
+cliche-detector = "cliche_detector.cli:main"
